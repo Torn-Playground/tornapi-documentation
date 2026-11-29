@@ -13,7 +13,7 @@ you would like to solve will get clarity on it and avoid time loss.
 - [TypeScript](https://www.typescriptlang.org/)
 - [React](https://reactjs.org/)
 - [Next.js 13 Beta](https://beta.nextjs.org/docs)
-  - [app directory](https://beta.nextjs.org/docs/routing/fundamentals)
+    - [app directory](https://beta.nextjs.org/docs/routing/fundamentals)
 - [TailwindCSS](https://tailwindcss.com/)
 - [DaisyUI](https://daisyui.com/)
 - [Floating UI](https://floating-ui.com/)
