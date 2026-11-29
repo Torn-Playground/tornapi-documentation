@@ -7,7 +7,7 @@
         "build": "next build",
         "start": "next start",
         "start:server": "next start -p 3010",
-        "lint": "npx @biomejs/biome check --write",
+        "lint": "biome check --write",
         "test": "jest --watch",
         "test:run": "jest"
     },
@@ -43,9 +43,5 @@
     ],
     "engines": {
         "node": "26.13.1"
-    },
-    "allowScripts": {
-        "@parcel/watcher@2.6.0": true,
-        "unrs-resolver@1.12.2": true
     }
 }
