@@ -26,11 +26,11 @@ you would like to solve will get clarity on it and avoid time loss.
 
 - Fork the [tornapi-documentation repository](https://github.com/Torn-Playground/tornapi-documentation) to your own
   account and then clone it to your local device.
-- Install the required dependencies using `npm ci`
+- Install the required dependencies using `bun install --frozen-lockfile`
 
 ### Run the project
 
-Run the following command to run the project in development mode: `npm run dev`
+Run the following command to run the project in development mode: `bun run dev`
 
 ### Making changes
 

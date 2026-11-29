@@ -21,8 +21,11 @@ jobs:
             - name: Checkout code
               uses: actions/checkout@v7
 
+            - name: Setup Bun
+              uses: oven-sh/setup-bun@v2
+
             - name: Installing dependencies
-              run: npm i --ignore-scripts
+              run: bun install --frozen-lockfile --ignore-scripts
 
             - name: Setup Biome
               uses: biomejs/setup-biome@v2
