@@ -27,8 +27,7 @@ export enum KeyBuilderActionType {
 }
 
 type KeyBuilderAction =
-    | { type: KeyBuilderActionType.SET_TITLE; title: string }
-    | { type: KeyBuilderActionType.TOGGLE_SELECTION; section: SectionType; selection: string };
+    { type: KeyBuilderActionType.SET_TITLE; title: string } | { type: KeyBuilderActionType.TOGGLE_SELECTION; section: SectionType; selection: string };
 
 function keyBuilderReducer(state: KeyBuilderState, action: KeyBuilderAction): KeyBuilderState {
     switch (action.type) {
