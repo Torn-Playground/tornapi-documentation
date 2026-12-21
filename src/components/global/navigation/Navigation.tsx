@@ -51,9 +51,9 @@ function Menu() {
                 </a>
             </li>
             <li>
-                <a href="https://api-playground.cr-central.com" target="_blank" rel="noreferrer">
+                <a href="https://api-playground.torn.com" target="_blank" rel="noreferrer">
                     <span className="inline-flex items-center gap-2">
-                        Unofficial v2 playground
+                        Official v2 playground
                         <ExternalLinkIcon size={14} className="shrink-0" />
                     </span>
                 </a>
